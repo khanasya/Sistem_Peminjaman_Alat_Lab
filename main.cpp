@@ -1,4 +1,3 @@
-
 #include <iostream>
 #include <string>
 #include <iomanip>
@@ -10,6 +9,7 @@ using namespace std;
 
 // =====================================================
 // STRUKTUR DATA
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 struct Alat {
@@ -50,6 +50,7 @@ struct PinjamanAktif {
 
 // =====================================================
 // FUNGSI TAMPILAN
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 void garis(char karakter = '=', int panjang = 76) {
@@ -84,6 +85,7 @@ void cetakKolom(string teks, int lebar) {
 
 // =====================================================
 // INPUT ANGKA - VALIDASI LEBIH KETAT
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 int inputAngka(string pesan) {
@@ -116,6 +118,7 @@ int inputAngka(string pesan) {
 
 // =====================================================
 // LINKED LIST - DATA ALAT
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 Node* cariNodeByKode(Node* head, string kode) {
@@ -200,6 +203,7 @@ void tambahAlat(Node*& head) {
 
 // =====================================================
 // ARRAY - REKAP STOK BERDASARKAN KATEGORI
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 void rekapStokKategori(Node* head) {
@@ -236,7 +240,7 @@ void rekapStokKategori(Node* head) {
     }
 
     cout << "\n";
-    judul("REKAP STOK BERDASARKAN KATEGORI");
+    judul("26.22.2587 REKAP STOK BERDASARKAN KATEGORI 26.22.2595");
 
     if (jumlahKategori == 0) {
         cout << "Belum ada data kategori.\n";
@@ -270,10 +274,11 @@ void rekapStokKategori(Node* head) {
 
 // =====================================================
 // TAMPILKAN DATA ALAT
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 void tampilkanAlat(Node* head) {
-    judul("DAFTAR ALAT LABORATORIUM");
+    judul("26.22.2587 DAFTAR ALAT LABORATORIUM 26.22.2595");
 
     if (head == NULL) {
         cout << "Belum ada data alat.\n";
@@ -317,6 +322,7 @@ void tampilkanAlat(Node* head) {
 
 // =====================================================
 // EDIT DATA ALAT
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 void editAlat(Node* head) {
@@ -369,6 +375,7 @@ void editAlat(Node* head) {
 
 // =====================================================
 // PEMERIKSAAN DATA SEBELUM DIHAPUS
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 bool adaDiAntrean(Peminjaman* front, string kode) {
@@ -415,6 +422,7 @@ bool adaDiRiwayat(Transaksi* top, string kode) {
 
 // =====================================================
 // HAPUS DATA ALAT
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 void hapusAlat(Node*& head, Peminjaman* front,
@@ -469,6 +477,7 @@ void hapusAlat(Node*& head, Peminjaman* front,
 
 // =====================================================
 // SEARCHING - SEQUENTIAL SEARCH
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 void cariAlat(Node* head) {
@@ -511,6 +520,7 @@ void cariAlat(Node* head) {
 
 // =====================================================
 // SORTING - BUBBLE SORT
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 void urutkanAlat(Node* head) {
@@ -544,6 +554,7 @@ void urutkanAlat(Node* head) {
 
 // =====================================================
 // PINJAMAN AKTIF
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 PinjamanAktif* cariPinjamanAktif(PinjamanAktif* head,
@@ -621,6 +632,7 @@ bool kurangiPinjamanAktif(PinjamanAktif*& head,
 
 // =====================================================
 // STACK - RIWAYAT TRANSAKSI
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 void tambahRiwayat(Transaksi*& top, string jenis,
@@ -686,6 +698,7 @@ void tampilkanRiwayat(Transaksi* top) {
 
 // =====================================================
 // QUEUE - ANTREAN PEMINJAMAN
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 void tambahAntrean(Peminjaman*& front, Peminjaman*& rear,
@@ -830,6 +843,7 @@ void prosesAntrean(Peminjaman*& front, Peminjaman*& rear,
 
 // =====================================================
 // PENGEMBALIAN ALAT
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 void pengembalianAlat(Node* head, Transaksi*& top,
@@ -914,6 +928,7 @@ void pengembalianAlat(Node* head, Transaksi*& top,
 
 // =====================================================
 // UNDO TRANSAKSI
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 void undoTransaksi(Node* head, Transaksi*& top,
@@ -1039,6 +1054,7 @@ void hapusSemuaPinjamanAktif(PinjamanAktif*& head) {
 
 // =====================================================
 // MENU UTAMA
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 void tampilkanMenu() {
@@ -1077,6 +1093,7 @@ void tampilkanMenu() {
 
 // =====================================================
 // MAIN PROGRAM
+// 26.22.2587 & 26.22.2595
 // =====================================================
 
 int main() {
